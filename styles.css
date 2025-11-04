@@ -1,0 +1,83 @@
+
+body{
+    margin: 0;
+    font-family: 'Minecraft', sans-serif;
+    min-height: 100vh;
+    background-color: #d5bdaf;
+    padding: 0;
+    min-width: 400px;
+    
+}
+.main{
+    background-color: #f5ebe0;
+    padding: 20px;
+    border-radius: 20px;
+
+    /* Make .main expand to fill most of the screen */
+    min-height: calc(100vh - 80px); /* adjust 80px based on desired top+bottom spacing */
+
+    margin: 5px 20px 40px 20px; /* 40px space top & bottom, 20px sides */
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+input{
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 2px solid #d6ccc2;
+    font-family: 'Minecraft', sans-serif;
+    
+    
+}
+button{
+    flex: 1;
+    padding: 5px 10px;
+    color: white;
+    background-color: #d6ccc2;
+    border: none;
+    margin-top: 10px;
+    margin-left: 2px;
+    font-family: 'Minecraft', sans-serif;
+    text-shadow: 2px 2px black;
+    font-size: medium;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #edede9;
+}
+ul{
+    list-style:none;
+    padding-left: 0;
+    color: #f5ebe0;
+}
+li{
+    margin-top: 5px;
+
+}
+a{
+    color: #d5bdaf;
+    text-shadow: 2px 2px white;
+    text-decoration: none;
+    font-size: medium;
+    margin-left: 2px;
+}
+h1{
+    color: white;
+    text-shadow: 2px 2px black;
+    font-size: 30px;
+    margin-left: 20px;
+    margin-top: 5px;
+    margin-bottom: 0px;
+    
+}
+.btn-container{
+    display:flex ;
+    gap:10px;
+    margin-top: 5px;
+}
+
